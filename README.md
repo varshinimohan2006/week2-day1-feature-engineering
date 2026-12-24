@@ -12,3 +12,9 @@
 - Missing: numeric median, categorical mode, drop >40% column
 - Assert zero missing; cleaned data in data/cleaned_dataset.csv
 - SimpleImputer vs KNNImputer compared; viva notes in notebook
+
+## Week 2 Day 2 Scaling
+- Encoders: Label, OneHot (city), Ordinal (level) with trade-offs
+- Scalers: Standard, MinMax, Robust; plot in data/scaling_before_after.png
+- SelectKBest top5: study_hrs, prev_score, attendance, level_ord, age
+- Scaled output: data/scaled_selected.csv; viva notes in notebook
