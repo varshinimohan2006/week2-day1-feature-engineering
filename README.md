@@ -18,3 +18,8 @@
 - Scalers: Standard, MinMax, Robust; plot in data/scaling_before_after.png
 - SelectKBest top5: study_hrs, prev_score, attendance, level_ord, age
 - Scaled output: data/scaled_selected.csv; viva notes in notebook
+
+## CIA Review (W2D2)
+- Leakage: fit encoder/scaler/SelectKBest on train only, use Pipeline
+- OneHot city: no order; Ordinal level: Beginner<Intermediate<Advanced
+- StandardScaler sensitive to outliers, RobustScaler preferred
