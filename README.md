@@ -47,3 +47,5 @@
 - Entry point: notebooks in `notebooks/`, MLflow UI via `py -m mlflow ui`
 - Key modules: pandas (data manipulation), scikit-learn (ML models), mlflow (experiment tracking)
 - Config: no .env file; settings are in notebook cells and MLflow defaults (mlflow.db)
+
+![MLflow UI running locally](docs/mlflow-ui.png)
