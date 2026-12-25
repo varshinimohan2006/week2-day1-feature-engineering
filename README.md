@@ -31,3 +31,19 @@
 - Viva: SMOTE duplicate illa, neighbour interpolation; accuracy misleading, use recall/F1
 
 - Deliverable: notebooks/feature_engineering.ipynb (same as week2_day3_smote_features.ipynb)
+
+## Week 1 Day 1 - Clone & Run (MLflow)
+- Installed: `py -m pip install mlflow scikit-learn pandas` (MLflow 3.18.2)
+- Note: `python` not in PATH on Windows, used `py` launcher
+- Run: `py -m mlflow ui --port 5000`
+- Verified running at http://127.0.0.1:5000 (screenshot taken)
+- Backend store: sqlite:///mlflow.db (local, not committed)
+
+## Week 1 Day 2 - Codebase Structure
+- `data/` - datasets (raw and engineered CSV files)
+- `notebooks/` - Jupyter notebooks for each day's work
+- `week2_day1/` - Week 2 Day 1 working files
+- `README.md` - project documentation and daily notes
+- Entry point: notebooks in `notebooks/`, MLflow UI via `py -m mlflow ui`
+- Key modules: pandas (data manipulation), scikit-learn (ML models), mlflow (experiment tracking)
+- Config: no .env file; settings are in notebook cells and MLflow defaults (mlflow.db)
