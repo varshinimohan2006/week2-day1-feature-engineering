@@ -29,3 +29,5 @@
 - Features: study_x_attendance (corr 0.91), effort_ratio, age_group
 - Manual SMOTE numpy interpolation, train only 53/11 -> 53/53, test untouched
 - Viva: SMOTE duplicate illa, neighbour interpolation; accuracy misleading, use recall/F1
+
+- Deliverable: notebooks/feature_engineering.ipynb (same as week2_day3_smote_features.ipynb)
