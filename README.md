@@ -23,3 +23,9 @@
 - Leakage: fit encoder/scaler/SelectKBest on train only, use Pipeline
 - OneHot city: no order; Ordinal level: Beginner<Intermediate<Advanced
 - StandardScaler sensitive to outliers, RobustScaler preferred
+
+## W2D3 SMOTE
+- high_score minority 12/80 (15%)
+- Features: study_x_attendance (corr 0.91), effort_ratio, age_group
+- Manual SMOTE numpy interpolation, train only 53/11 -> 53/53, test untouched
+- Viva: SMOTE duplicate illa, neighbour interpolation; accuracy misleading, use recall/F1
