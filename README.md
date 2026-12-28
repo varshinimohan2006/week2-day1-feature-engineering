@@ -66,3 +66,31 @@
 - day1_feature_engineering.ipynb - feature engineering notebook
 - mlflow.db - MLflow experiment tracking database
 - README.md - project documentation
+
+## Data Flow
+```text
+Input Data (CSV / sklearn dataset)
+        |
+        v
+Data Loading & Cleaning (pandas - w1d2_pandas.py)
+        |
+        v
+Feature Engineering & Scaling (w2d4_scaling.py)
+        |
+        v
+Model Training (scikit-learn)
+        |
+        v
+MLflow Tracking (params, metrics, artifacts -> mlflow.db)
+        |
+        v
+MLflow UI (compare runs) -> Model Registry (best model)
+```
+
+**Input:** Raw dataset (CSV files / sklearn datasets like Iris, Wine)
+
+**Processing:** pandas cleaning, feature engineering, train/test split and scaling with StandardScaler/MinMaxScaler
+
+**Output:** Trained model, evaluation metrics, plots in docs/, and logged experiments in MLflow UI
+
+**Core concept - ML experiment lifecycle:** Tracking (log params/metrics/artifacts per run), Model Registry (version and stage the best model), and Artifact Storage (save models, plots, and files for each run)
