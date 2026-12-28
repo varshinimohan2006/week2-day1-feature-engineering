@@ -54,3 +54,15 @@
 - StandardScaler: mean 0, std 1, gradient-based models ku.
 - MinMaxScaler: 0-1 range, bounded input thevai padura models ku.
 - Scaler train data la mattum fit pannanum, illana data leakage.
+
+## Project Structure
+- data/ - datasets (raw and cleaned)
+- docs/ - plots and comparison images
+- models/ - saved models and scaler.pkl
+- notebooks/ - Jupyter notebooks
+- week2_day1/ - Week 2 Day 1 work
+- w1d2_pandas.py - W1D2 Pandas data manipulation
+- w2d4_scaling.py - W2D4 train/test split and scaling
+- day1_feature_engineering.ipynb - feature engineering notebook
+- mlflow.db - MLflow experiment tracking database
+- README.md - project documentation
