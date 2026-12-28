@@ -49,3 +49,8 @@
 - Config: no .env file; settings are in notebook cells and MLflow defaults (mlflow.db)
 
 ![MLflow UI running locally](docs/mlflow-ui.png)
+
+## W2D4: Scaling
+- StandardScaler: mean 0, std 1, gradient-based models ku.
+- MinMaxScaler: 0-1 range, bounded input thevai padura models ku.
+- Scaler train data la mattum fit pannanum, illana data leakage.
