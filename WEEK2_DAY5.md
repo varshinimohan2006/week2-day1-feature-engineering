@@ -16,3 +16,14 @@
 py -3.12 preprocessing/pipeline.py
 py -3.12 tests/test_preprocessing.py
 Python 3.12 is used because 3.15 blocks the scikit-learn DLL on this machine.
+
+## CIA review changes
+- Replaced manual get_dummies + separate scaler.pkl with one ColumnTransformer
+  (median imputer + StandardScaler for numeric, Unknown imputer +
+  OneHotEncoder(handle_unknown="ignore") for city/level), saved together as
+  models/preprocessor.pkl with joblib.
+- Unseen category test: city="Bangalore" at inference keeps shape (80, 11)
+  and sets all city columns to 0 instead of crashing or adding a column.
+- fit=False without a saved preprocessor raises a clear FileNotFoundError.
+- Common pitfall: never use fit=True at inference, it would refit the scaler
+  and encoder on the new data and shift every value.
